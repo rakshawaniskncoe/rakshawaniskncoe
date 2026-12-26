@@ -55,7 +55,7 @@ building data-driven solutions.
 
 ---
 
-## 📚 Areas of Expertise
+## 📚 Technical Competencies
 
 - Exploratory Data Analysis (EDA)
 - Data Cleaning and Preprocessing
